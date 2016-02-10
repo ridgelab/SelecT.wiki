@@ -1,5 +1,5 @@
 ##Pages:
-* Home
+* Introduction
 * Installation
 * Usage
 * Phase 1 (environmental setup)
@@ -7,5 +7,5 @@
 * Phase 3 (analyse significance)
 * Examples
 * License
-* Funding and Acknowledgements
+* Acknowledgements
 * Contact
