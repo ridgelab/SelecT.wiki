@@ -3,9 +3,9 @@
 * [Installation](https://github.com/ridgelab/SelecT/wiki/Installation)
 * [Usage](https://github.com/ridgelab/SelecT/wiki/Usage)
 * [Phase 1] (https://github.com/ridgelab/SelecT/wiki/Phase-1-(environmental-setup)) (environmental setup)
-* Phase 2 (calculate statistics)
-* Phase 3 (analyse significance)
-* Examples
-* License
-* Acknowledgements
-* Contact
+* [Phase 2] (https://github.com/ridgelab/SelecT/wiki/Phase-2-(calculate-statistics)) (calculate statistics)
+* [Phase 3] (https://github.com/ridgelab/SelecT/wiki/Phase-3-(analyse-significance)) (analyse significance)
+* [Examples](https://github.com/ridgelab/SelecT/wiki/Examples)
+* [License](https://github.com/ridgelab/SelecT/wiki/License)
+* [Acknowledgements](https://github.com/ridgelab/SelecT/wiki/Acknowledgements)
+* [Contact](https://github.com/ridgelab/SelecT/wiki/Contact)
