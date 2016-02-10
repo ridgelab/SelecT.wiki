@@ -1,4 +1,5 @@
 ##Pages:
+* [Home](https://github.com/ridgelab/SelecT/wiki)
 * Introduction
 * Installation
 * Usage
